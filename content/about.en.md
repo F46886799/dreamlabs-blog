@@ -25,7 +25,7 @@ Here's a small card you can take away:
 {{< cards >}}
 {{< card title="Contact card" icon="fa-solid fa-address-card" >}}
 - X: [@FrankFintech](https://x.com/FrankFintech)
-- WeChat: `frank_fintech_2026` (mention that you found me through the blog)
+- WeChat: `F46886799` (mention that you found me through the blog)
 - GitHub: [F46886799](https://github.com/F46886799)
 - Blog RSS: [subscribe](blog/index.xml)
 {{< /card >}}
