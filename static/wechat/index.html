@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微信联系卡 — 张甫 (Frank)</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    min-height: 100%;
+    background: #dce5e0;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px 76px;
+  }
+  .stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .mp-card-wrap {
+    display: inline-flex;
+    border-radius: 24px;
+    box-shadow: 0 24px 64px rgba(20, 45, 34, 0.22), 0 2px 8px rgba(20, 45, 34, 0.08);
+    overflow: hidden;
+    background: #ffffff;
+  }
+  .mp-card-wrap svg {
+    display: block;
+    width: min(88vw, 400px);
+    height: auto;
+  }
+  .style-dock {
+    position: fixed;
+    left: 50%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    padding: 5px 8px;
+    border-radius: 999px;
+    background: rgba(16, 18, 22, 0.84);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
+    font: 500 11px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    z-index: 100;
+    white-space: nowrap;
+  }
+  .style-dock a {
+    color: rgba(255, 255, 255, 0.72);
+    padding: 5px 8px;
+    border-radius: 999px;
+    transition: all 0.15s ease;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .style-dock a:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.14);
+  }
+  .style-dock a[aria-current="page"] {
+    background: #07c160;
+    color: #ffffff;
+    font-weight: 700;
+  }
+  .style-dock .dl-btn {
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    transition: all 0.15s ease;
+  }
+  .style-dock .dl-btn:hover {
+    background: #07c160;
+    color: #ffffff;
+  }
+  .style-dock .icon-btn {
+    color: rgba(255, 255, 255, 0.88);
+    padding: 5px 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .style-dock .icon-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.18);
+  }
+  .style-dock .sep {
+    width: 1px;
+    height: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 0 2px;
+  }
+  @media (max-width: 640px) {
+    .style-dock { max-width: calc(100vw - 16px); overflow-x: auto; scrollbar-width: none; gap: 1px; padding: 4px 6px; }
+    .style-dock::-webkit-scrollbar { display: none; }
+    .style-dock a[href*="/me/"]:not([href$="/me/"]):not(.nav-arrow):not(.icon-btn):not([aria-current]) { display: none; }
+    .style-dock > .sep:first-of-type { display: none; }
+  }
+  @media (max-width: 420px) {
+    .style-dock .dl-btn span { display: none; }
+    .style-dock .dl-btn { padding: 5px 8px; }
+  }
+
+  .wx-card { width: min(88vw, 400px); padding: 24px 20px 28px; background: #fff; border-radius: 24px; box-shadow: 0 24px 64px rgba(20,45,34,.22); text-align: center; color: #273a31; }
+  .wx-kicker { font: 600 10px/1 ui-monospace, monospace; letter-spacing: .18em; color: #83918a; }
+  .wx-card h1 { margin: 10px 0 16px; font-size: 24px; font-weight: 700; }
+  .wx-card h1 span { font-size: 13px; font-weight: 500; color: #83918a; margin-left: 6px; }
+  .wx-card img { display: block; width: 100%; max-width: 300px; margin: 0 auto 16px; border-radius: 12px; }
+  .wx-id, .wx-mail { margin: 4px 0; font-size: 13px; }
+  .wx-hint { margin: 14px 0 0; font-size: 12px; color: #83918a; }
+</style>
+</head>
+<body>
+  <main class="stage">
+    <div class="mp-card-wrap">
+      <div class="wx-card">
+      <div class="wx-kicker">WECHAT · 微信</div>
+      <h1>张甫 <span>Frank</span></h1>
+      <img src="/img/wechat-qr-full.jpg" alt="张甫的微信二维码，微信号 F46886799">
+      <p class="wx-id">微信号：F46886799</p>
+      <p class="wx-mail">f.46886799@gmail.com</p>
+      <p class="wx-hint">扫一扫二维码，添加我为好友</p>
+    </div>
+    </div>
+  </main>
+  <nav class="style-dock" aria-label="Card Navigation">
+    <a class="nav-arrow" href="/me/9/" title="←" aria-label="Previous">‹</a><a href="/me/" title="总览">总览</a><span class="sep"></span><a href="/me/0/" title="PostgreSQL 经典四象限">00</a><a href="/me/1/" title="瑞士国际主义网格">01</a><a href="/me/2/" title="东方宣纸与朱印">02</a><a href="/me/3/" title="PostgreSQL 极客终端">03</a><a href="/me/4/" title="黑金奢华压凹">04</a><a href="/me/5/" title="工程蓝图与架构制图">05</a><a href="/me/6/" title="包豪斯几何构成">06</a><a href="/me/7/" title="冰川等高线博物手札">07</a><a href="/me/8/" title="钛金属与极光毛玻璃">08</a><a href="/me/9/" title="新粗野主义波普">09</a><span class="sep"></span><a href="/wechat/" aria-current="page" title="微信：F46886799">微信</a><a class="nav-arrow" href="/me/" title="→" aria-label="Next">›</a><span class="sep"></span><button type="button" class="dl-btn" onclick="downloadWechatPng(this, 'frank-wechat-official.png')" title="下载"><svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8m0 0-3-3m3 3 3-3M2.5 13h11"/></svg><span>下载</span></button><a class="icon-btn lang-btn" href="/en/wechat/" title="切换语言: English" aria-label="切换语言: English"><svg viewBox="0 0 640 512" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M0 128C0 92.7 28.7 64 64 64H256h48 16H576c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H320 304 256 64c-35.3 0-64-28.7-64-64V128zm320 0V384H576V128H320zM178.3 175.9c-3.2-7.2-10.4-11.9-18.3-11.9s-15.1 4.7-18.3 11.9l-64 144c-4.5 10.1 .1 21.9 10.2 26.4s21.9-.1 26.4-10.2l8.9-20.1h73.6l8.9 20.1c4.5 10.1 16.3 14.6 26.4 10.2s14.6-16.3 10.2-26.4l-64-144zM160 233.2L179 276H141l19-42.8zM448 164c11 0 20 9 20 20v4h44 16c11 0 20 9 20 20s-9 20-20 20h-2l-1.6 4.5c-8.9 24.4-22.4 46.6-39.6 65.4c.9 .6 1.8 1.1 2.7 1.6l18.9 11.3c9.5 5.7 12.5 18 6.8 27.4s-18 12.5-27.4 6.8l-18.9-11.3c-4.5-2.7-8.8-5.5-13.1-8.5c-10.6 7.5-21.9 14-34 19.4l-3.6 1.6c-10.1 4.5-21.9-.1-26.4-10.2s.1-21.9 10.2-26.4l3.6-1.6c6.4-2.9 12.6-6.1 18.5-9.8l-12.2-12.2c-7.8-7.8-7.8-20.5 0-28.3s20.5-7.8 28.3 0l14.6 14.6 .5 .5c12.4-13.1 22.5-28.3 29.8-45H448 376c-11 0-20-9-20-20s9-20 20-20h52v-4c0-11 9-20 20-20z"/></svg></a><a class="icon-btn home-btn" href="/" title="返回主页" aria-label="返回主页"><svg viewBox="0 0 576 512" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M575.8 255.5c0 18-15 32.1-32 32.1h-32l.7 160.2c0 2.7-.2 5.4-.5 8.1V472c0 22.1-17.9 40-40 40H456c-1.1 0-2.2 0-3.3-.1c-1.4 .1-2.8 .1-4.2 .1H416 392c-22.1 0-40-17.9-40-40V448 384c0-17.7-14.3-32-32-32H256c-17.7 0-32 14.3-32 32v64 24c0 22.1-17.9 40-40 40H160 128.1c-1.5 0-3-.1-4.5-.2c-1.2 .1-2.4 .2-3.6 .2H104c-22.1 0-40-17.9-40-40V360c0-.9 0-1.9 .1-2.8V287.6H32c-18 0-32-14-32-32.1c0-9 3-17 10-24L266.4 8c7-7 15-8 22-8s15 2 21 7L564.8 231.5c8 7 12 15 11 24z"/></svg></a>
+  </nav>
+  <script>
+    async function downloadWechatPng(btnEl, filename) {
+      try {
+        if (btnEl) btnEl.style.opacity = '0.55';
+        const svgEl = document.querySelector('.mp-card-wrap svg');
+        const serialized = new XMLSerializer().serializeToString(svgEl);
+        const dataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(serialized);
+        const img = new Image();
+        await new Promise((resolve, reject) => {
+          img.onload = resolve;
+          img.onerror = reject;
+          img.src = dataUrl;
+        });
+        const canvas = document.createElement('canvas');
+        canvas.width = 1200;
+        canvas.height = 1380;
+        const ctx = canvas.getContext('2d');
+        ctx.drawImage(img, 0, 0, 1200, 1380);
+        const a = document.createElement('a');
+        a.href = canvas.toDataURL('image/png');
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+      } finally {
+        if (btnEl) btnEl.style.opacity = '';
+      }
+    }
+    document.addEventListener('keydown', e => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D' || e.key === 'l' || e.key === 'L') location.href = '/me/';
+      if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A' || e.key === 'h' || e.key === 'H') location.href = '/me/9/';
+    });
+  </script>
+</body>
+</html>

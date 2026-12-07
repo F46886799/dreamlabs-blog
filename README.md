@@ -18,10 +18,13 @@ content/                     全部页面；无后缀 = 中文，.en.md = 英文
   blog/                      博客：卡片网格索引、标签/分类、RSS
   notes/                     笔记：Docs 阅读外壳，长期维护的技术备忘
   about.md / about.en.md     关于页
+  projects.md / projects.en.md  项目页
+  skills.md / skills.en.md   技能页（agent skills 清单）
 data/
   home/zh.yaml, en.yaml      数据驱动首页（Hero / 卡片 / CTA）
   footer/zh.yaml, en.yaml    页脚链接
 static/favicon.svg           浏览器图标
+static/me/, static/wechat/   静态名片页与微信联系卡（手写 HTML，直接发布）
 .github/workflows/           部署工作流（Cloudflare Pages / GitHub Pages）
 .gitignore                   排除 public/、resources/、.hugo_build.lock、.hugo_cache/
 ```
@@ -51,6 +54,8 @@ hugo --cleanDestinationDir --gc --minify --environment production --printPathWar
 - **博客**：文章放在 `content/blog/` 下任意子目录，`type: blog` 由栏目 `cascade` 继承。`date` 决定排序，RSS 地址为 `/blog/index.xml` 与 `/en/blog/index.xml`。标签与分类写在 front matter 里。
 - **笔记**：`content/notes/` 使用 `type: docs`，有左侧栏和右侧大纲，适合长期更新的清单与备忘。
 - **关于页**：`content/about.md` 与 `content/about.en.md`，联系方式用 OINK 卡片组件呈现。
+- **项目 / 技能页**：`content/projects.*`、`content/skills.*`；顶部导航在 `hugo.yml` 的 `menus.main` 中配置，技能页收录 `dreamlabs-agent-skills` 仓库的 agent skills。
+- **静态名片**：`static/me/`（10 款名片）与 `static/wechat/`（微信联系卡）为手写 HTML，不经过 Hugo 模板；改完直接构建即可。
 - **首页与页脚**：首页不是手写模板。改 `data/home/zh.yaml` / `en.yaml` 的 `sections` 与对应数据块；页脚链接改 `data/footer/*.yaml`。站内链接写成不带前导斜杠的路径（如 `blog/`），主题会自动补上语言前缀。
 - **外观与功能**：默认 Paper 预设，外观菜单提供 Paper、Slate、GitHub、Ink、News、Terminal 六套风格，深色模式已开启；本地全文搜索、每页 Markdown 输出、`llms.txt` 与 RSS 均已开启。配置集中在 `hugo.yml` 的 `params` 与 `params.ui`。
 
@@ -76,4 +81,4 @@ Cloudflare 自定义域名成为生产地址后，把 `CLOUDFLARE_SITE_URL` 设�
 - 其余博客文章与笔记是占位示例，换成自己的内容、日期与标签
 - `static/favicon.svg` 是通用字母图标，可换成正式 Logo
 
-X（`@FrankFintech`）和微信（`frank_fintech_2026`）已填入首页、页脚与关于页。
+X（`@FrankFintech`）、微信（`F46886799`）与邮箱（`f.46886799@gmail.com`）已填入首页、页脚、关于页与静态名片页。名片二维码图片放在 `static/img/wechat-qr*.jpg`。
