@@ -16,6 +16,8 @@ languages:
         - { identifier: home, name: 首页, pageRef: /, weight: 10, params: { icon: fa-solid fa-house } }
         - { identifier: blog, name: 博客, pageRef: /blog, weight: 20, params: { icon: fa-solid fa-blog } }
         - { identifier: notes, name: 笔记, pageRef: /notes, weight: 30, params: { icon: fa-solid fa-book } }
+        - { identifier: projects, name: 项目, pageRef: /projects, weight: 35, params: { icon: fa-solid fa-diagram-project } }
+        - { identifier: skills, name: 技能, pageRef: /skills, weight: 36, params: { icon: fa-solid fa-toolbox } }
         - { identifier: about, name: 关于, pageRef: /about, weight: 40, params: { icon: fa-solid fa-user } }
         - { identifier: tags, name: 标签, pageRef: /tags, weight: 50, params: { icon: fa-solid fa-tags } }
   en:
@@ -31,6 +33,8 @@ languages:
         - { identifier: home, name: Home, pageRef: /, weight: 10, params: { icon: fa-solid fa-house } }
         - { identifier: blog, name: Blog, pageRef: /blog, weight: 20, params: { icon: fa-solid fa-blog } }
         - { identifier: notes, name: Notes, pageRef: /notes, weight: 30, params: { icon: fa-solid fa-book } }
+        - { identifier: projects, name: Projects, pageRef: /projects, weight: 35, params: { icon: fa-solid fa-diagram-project } }
+        - { identifier: skills, name: Skills, pageRef: /skills, weight: 36, params: { icon: fa-solid fa-toolbox } }
         - { identifier: about, name: About, pageRef: /about, weight: 40, params: { icon: fa-solid fa-user } }
         - { identifier: tags, name: Tags, pageRef: /tags, weight: 50, params: { icon: fa-solid fa-tags } }
 
