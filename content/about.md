@@ -25,7 +25,7 @@ weight: 40
 {{< cards >}}
 {{< card title="联系卡" icon="fa-solid fa-address-card" >}}
 - X：[@FrankFintech](https://x.com/FrankFintech)
-- 微信：`frank_fintech_2026`（加好友时说一声是从博客过来的）
+- 微信：`F46886799`（加好友时说一声是从博客过来的）
 - GitHub：[F46886799](https://github.com/F46886799)
 - 博客 RSS：[订阅更新](blog/index.xml)
 {{< /card >}}
