@@ -1,0 +1,38 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: Fintech · Recommender Systems · Engineering
+  title_lines:
+    - words: [{ text: "Hi, I'm Frank." }]
+    - words: [{ text: "I build things, and take notes." }]
+  lead: A fintech veteran, a deep-learning recommender-systems lecturer at a 985 university, a full-stack engineer, and a newcomer to blockchain and IoT. This is where I write about bugs I fixed, projects I shipped, and books I read.
+  actions:
+    - { label: Read the blog, url: blog/, icon: fa-solid fa-pen, style: primary }
+    - { label: GitHub, url: 'https://github.com/F46886799', external: true, icon: fa-brands fa-github, style: ghost }
+    - { label: X, url: 'https://x.com/FrankFintech', external: true, icon: fa-brands fa-x-twitter, style: ghost }
+
+cards:
+  eyebrow: Start here
+  title: Three ways in
+  columns: 3
+  items:
+    - title: Blog
+      desc: Engineering practice, teaching retrospectives and reading notes, newest first.
+      icon: fa-solid fa-blog
+      url: blog/
+    - title: Notes
+      desc: Long-lived technical notes and cheat sheets, organized by topic.
+      icon: fa-solid fa-book
+      url: notes/
+    - title: About
+      desc: Who I am, what I'm working on, and how to reach me.
+      icon: fa-solid fa-user
+      url: about/
+
+cta:
+  title: Want to keep in touch?
+  text: Subscribe to the blog RSS feed, or find me on X.
+  label: Subscribe via RSS
+  url: blog/index.xml
+  style: primary

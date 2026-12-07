@@ -1,0 +1,38 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: 金融科技 · 推荐系统 · 工程实践
+  title_lines:
+    - words: [{ text: 你好，我是 Frank。 }]
+    - words: [{ text: 写工程，也写读书笔记。 }]
+  lead: 金融科技老兵、985 高校深度学习推荐系统讲师、全栈工程师，也是区块链与物联网领域的新兵。这里记录我踩过的坑、做过的项目和读过的书。
+  actions:
+    - { label: 读博客, url: blog/, icon: fa-solid fa-pen, style: primary }
+    - { label: GitHub, url: 'https://github.com/F46886799', external: true, icon: fa-brands fa-github, style: ghost }
+    - { label: X, url: 'https://x.com/FrankFintech', external: true, icon: fa-brands fa-x-twitter, style: ghost }
+
+cards:
+  eyebrow: 从这里开始
+  title: 三个入口
+  columns: 3
+  items:
+    - title: 博客
+      desc: 工程实践、教学复盘与读书笔记，按时间排列。
+      icon: fa-solid fa-blog
+      url: blog/
+    - title: 笔记
+      desc: 长期维护的技术备忘，按主题慢慢沉淀。
+      icon: fa-solid fa-book
+      url: notes/
+    - title: 关于
+      desc: 我是谁、正在做什么，以及怎么联系我。
+      icon: fa-solid fa-user
+      url: about/
+
+cta:
+  title: 想继续聊？
+  text: 订阅博客 RSS，或者在 X 上找到我。
+  label: 订阅 RSS
+  url: blog/index.xml
+  style: primary

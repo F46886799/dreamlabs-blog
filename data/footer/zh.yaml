@@ -1,0 +1,15 @@
+brand:
+  name: Frank 的博客
+  tagline: 金融科技、推荐系统、工程实践与读书笔记。
+columns:
+  - title: 栏目
+    links:
+      - { label: 博客, url: /zh/blog/ }
+      - { label: 笔记, url: /zh/notes/ }
+      - { label: 关于, url: /zh/about/ }
+      - { label: 标签, url: /zh/tags/ }
+  - title: 外面
+    links:
+      - { label: GitHub, url: 'https://github.com/F46886799', external: true }
+      - { label: X, url: 'https://x.com/FrankFintech', external: true }
+      - { label: RSS, url: /zh/blog/index.xml }

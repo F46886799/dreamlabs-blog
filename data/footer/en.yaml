@@ -1,0 +1,15 @@
+brand:
+  name: Frank's Blog
+  tagline: Fintech, recommender systems, engineering practice and reading notes.
+columns:
+  - title: Sections
+    links:
+      - { label: Blog, url: /blog/ }
+      - { label: Notes, url: /notes/ }
+      - { label: About, url: /about/ }
+      - { label: Tags, url: /tags/ }
+  - title: Elsewhere
+    links:
+      - { label: GitHub, url: 'https://github.com/F46886799', external: true }
+      - { label: X, url: 'https://x.com/FrankFintech', external: true }
+      - { label: RSS, url: /blog/index.xml }
